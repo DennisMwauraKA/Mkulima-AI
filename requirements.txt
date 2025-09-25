@@ -1,0 +1,12 @@
+langchain
+langgraph
+faiss-cpu
+groq
+langchain-community
+langchain-groq
+numpy
+sentence-transformers==5.0.0
+torch>=2.0.0
+scikit-learn>=1.0.0
+pandas
+datasets
